@@ -1,0 +1,16 @@
+{
+  "domain": "drivvo",
+  "name": "Drivvo",
+  "codeowners": [
+    "@hudsonbrendon",
+    "@dougiteixeira",
+    "@xandersk8"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/xandersk8/HA-drivvo#readme",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/xandersk8/HA-drivvo/issues",
+  "requirements": [],
+  "version": "2.5.3"
+}
