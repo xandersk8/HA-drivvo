@@ -328,9 +328,9 @@ async def get_data_vehicle(hass, user, password, id_vehicle):
                             volume += volume_calc
                 
                 if volume > 0 and odometer_old is not None:
-                    refuelling_last_average = (
-                        refuellings_odometers[0]["odometro"] - odometer_old
-                    ) / (volume)
+                    refuelling_last_average = (odometer_init - odometer_old) / (
+                        volume
+                    )
                 else:
                     refuelling_last_average = 0
 

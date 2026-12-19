@@ -190,12 +190,16 @@ class DrivvoSensorEntity(CoordinatorEntity, SensorEntity):
         self._attr_has_entity_name = True
 
         # Set device info
+        data = coordinator.data
+        model_name = (
+            f"{data.manufacturer} {data.model}" if data is not None else (model or vehicle_name)
+        )
         self._attr_device_info = DeviceInfo(
             entry_type=dr.DeviceEntryType.SERVICE,  # Changed back from DEVICE to SERVICE
             identifiers={(DOMAIN, vehicle_id)},
             name=vehicle_name,
             manufacturer="Drivvo",
-            model=f"{coordinator.data.manufacturer} {coordinator.data.model}",
+            model=model_name,
             sw_version="2.0.0",
         )
 
